@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Global Cookie Harvester",
+  "version": "2.0",
+  "description": "Lấy toàn bộ cookie từ các tab đang mở và lưu trữ.",
+  "permissions": [
+    "cookies",
+    "tabs",
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
